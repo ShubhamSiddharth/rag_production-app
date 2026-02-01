@@ -1,0 +1,19 @@
+[project]
+name = "ragproductionapp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.128.0",
+    "inngest>=0.5.13",
+    "llama-index-core>=0.14.12",
+    "llama-index-readers-file>=0.5.6",
+    "logging>=0.4.9.6",
+    "matplotlib>=3.10.8",
+    "openai>=2.15.0",
+    "python-dotenv>=1.2.1",
+    "qdrant-client>=1.16.2",
+    "streamlit>=1.53.0",
+    "uvicorn>=0.40.0",
+]
